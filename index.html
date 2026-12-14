@@ -1,15 +1,130 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>UltraMe · UltraMe</title><link rel="icon" href="icon.png"><style>:root{--bg:#F6F8FC;--card:#fff;--ink:#0B1730;--soft:#5B6880;--accent:#2F6FEB;--line:#E3E8F2}
-@media (prefers-color-scheme:dark){:root{--bg:#08101F;--card:#0F1B2D;--ink:#EEF3FF;--soft:#93A1BC;--accent:#6EA8FE;--line:#1E2B42}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
-main{max-width:720px;margin:0 auto;padding:32px 16px 56px}header{display:flex;align-items:center;gap:12px;margin-bottom:24px}
-header img{width:44px;height:44px;border-radius:11px}header b{font-size:20px}nav{margin-left:auto;font-size:14px}
-a{color:var(--accent)}h1{font-size:30px;line-height:1.2;margin:0}.upd{color:var(--soft);margin:6px 0 8px}
-h2{font-size:19px;margin:28px 0 8px}p{margin:8px 0}ul{margin:8px 0;padding-left:22px}li{margin:4px 0}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-top:28px;text-align:center;font-weight:700}
-footer{margin-top:40px;color:var(--soft);font-size:14px}</style></head>
-<body><main><header><img src="icon.png" alt=""><b>UltraMe</b><nav><a href="support-en.html">English</a></nav></header>
-<h1>UltraMe</h1><p>Ton coach de course, du demi-marathon à l’ultra. / Your running coach, from half marathon to ultra.</p><p><a href="support.html">Support</a> · <a href="confidentialite.html">Confidentialité</a> · <a href="conditions.html">Conditions d’utilisation</a> · <a href="support-en.html">Support (EN)</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms of Use</a></p>
-<footer>© 2026 UltraMe · <a href="confidentialite.html">Confidentialité</a> · <a href="support.html">Support</a> · <a href="conditions.html">Conditions</a></footer>
-</main></body></html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UltraMe · Deviens l’Ultra Toi</title>
+<meta name="description" content="Ton coach de course IA, du demi-marathon à l’ultra, sur route et en trail. Inscris-toi à la liste d’attente.">
+<meta name="theme-color" content="#0A0E16">
+<link rel="icon" type="image/png" sizes="48x48" href="img/favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="canonical" href="https://ultrame-app.com/">
+<link rel="alternate" hreflang="fr" href="https://ultrame-app.com/">
+<link rel="alternate" hreflang="en" href="https://ultrame-app.com/en.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UltraMe">
+<meta property="og:title" content="UltraMe · Deviens l’Ultra Toi">
+<meta property="og:description" content="Ton coach de course IA, du demi-marathon à l’ultra, sur route et en trail. Inscris-toi à la liste d’attente.">
+<meta property="og:url" content="https://ultrame-app.com/">
+<meta property="og:image" content="https://ultrame-app.com/img/og.jpg">
+<meta property="og:locale" content="fr_CA">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="landing">
+<header class="top"><div class="wrap topin">
+<a class="brand" href="index.html"><img src="img/logo-u.png" alt="" width="23" height="30"><span>UltraMe</span></a>
+<nav><a class="hide-sm" href="#fonctions">Fonctions</a><a class="hide-sm" href="#comment">Comment ça marche</a><a class="hide-sm" href="#faq">Questions</a><a class="lang" href="en.html" hreflang="en">EN</a><a class="btn btn-sm" href="#liste">Rejoindre la liste</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap herogrid">
+<div class="herotext">
+<p class="pill">Bientôt sur Android</p>
+<h1>Deviens <span class="grad">l’Ultra Toi</span></h1>
+<p class="lead">Atteins de nouveaux objectifs, du demi à l’ultra. UltraMe crée ton plan de course semaine après semaine à partir de tes bilans, avec Kova, ton coach IA.</p>
+<form class="wl" id="wl-top" novalidate>
+<label class="sr" for="wl-top-email">Ton courriel</label>
+<div class="wlrow"><input id="wl-top-email" type="email" name="email" autocomplete="email" inputmode="email" required maxlength="254" placeholder="ton@courriel.com">
+<input class="hp" type="text" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn" type="submit">Rejoindre la liste d’attente</button></div>
+<p class="wlmsg" role="status" aria-live="polite"></p>
+<p class="wlnote">Un courriel pour t’avertir du lancement. Aucune pub, désinscription en tout temps. <a href="confidentialite.html">Confidentialité</a></p>
+</form>
+</div>
+<div class="heroart">
+<div class="phone"><img src="img/ecran-plan.jpg" alt="La semaine du plan dans UltraMe" width="280" height="577"></div>
+<img class="kova" src="img/kova.png" alt="Kova" width="190" height="285">
+</div>
+</div></section>
+
+<section class="sec" id="fonctions"><div class="wrap">
+<h2 class="h2">Un coach dans ta poche</h2>
+<div class="grid3">
+<div class="card feat"><span class="dot long"></span><h3>Un plan qui s’adapte à toi</h3><p>Chaque semaine est créée à partir de tes bilans : séances faites, fatigue, douleur. Une semaine difficile ? La suivante s’ajuste.</p></div>
+<div class="card feat"><span class="dot strength"></span><h3>Kova, ton coach IA</h3><p>Pose-lui tes questions sur ton entraînement, ta nutrition ou ta course. Il peut aussi déplacer ou modifier tes séances pour toi.</p></div>
+<div class="card feat"><span class="dot qual"></span><h3>Route et trail, du demi à l’ultra</h3><p>Demi-marathon, marathon ou ultra. Le dénivelé, les sorties longues et les semaines allégées sont prévus dans ton plan.</p></div>
+<div class="card feat"><span class="dot easy"></span><h3>Ta montre remplit ton bilan</h3><p>Connecte ta montre ou l’app santé de ton téléphone : la distance, la durée et la fréquence cardiaque de tes courses s’ajoutent toutes seules.</p></div>
+<div class="card feat"><span class="dot strength"></span><h3>Renforcement guidé</h3><p>Des séances de renforcement pour coureurs, avec chrono, temps de repos et une illustration de chaque exercice.</p></div>
+<div class="card feat"><span class="dot long"></span><h3>Fondé sur la science</h3><p>Tes allures sont calculées selon ton niveau (méthode VDOT de Jack Daniels), avec des zones cardiaques et une progression du volume fondées sur des études.</p></div>
+</div>
+</div></section>
+
+<section class="sec" id="comment"><div class="wrap">
+<h2 class="h2">Comment ça marche</h2>
+<div class="grid3">
+<div class="card step"><span class="num">1</span><h3>Réponds au questionnaire</h3><p>Ton objectif, ta course, ton niveau et tes disponibilités. Environ 5 minutes.</p></div>
+<div class="card step"><span class="num">2</span><h3>Reçois ton plan</h3><p>Ton plan d’ensemble jusqu’au jour de ta course, et le détail de chaque séance : allures, durées, étapes.</p></div>
+<div class="card step"><span class="num">3</span><h3>Fais tes bilans</h3><p>Après chaque séance, un bilan rapide. Kova s’en sert pour créer ta semaine suivante.</p></div>
+</div>
+</div></section>
+
+<section class="sec"><div class="wrap shots">
+<figure><div class="phone"><img src="img/ecran-plan.jpg" alt="" width="280" height="577" loading="lazy"></div><figcaption>Ta semaine, séance par séance</figcaption></figure>
+<figure><div class="phone"><img src="img/ecran-kova.jpg" alt="" width="280" height="557" loading="lazy"></div><figcaption>Kova répond à tes questions</figcaption></figure>
+</div></section>
+
+<section class="sec" id="faq"><div class="wrap narrow">
+<h2 class="h2">Questions</h2>
+<details class="card qa"><summary>Quand sort UltraMe ?</summary><p>D’abord sur Android, bientôt. La version iPhone suivra. Inscris-toi à la liste d’attente pour être averti par courriel le jour du lancement.</p></details>
+<details class="card qa"><summary>Pour qui est UltraMe ?</summary><p>Pour les coureurs qui préparent un demi-marathon, un marathon ou un ultra, sur route ou en trail.</p></details>
+<details class="card qa"><summary>Est-ce que Kova remplace un médecin ?</summary><p>Non. Les plans UltraMe sont des plans d’entraînement, pas un avis médical. En cas de douleur qui persiste, consulte un professionnel de la santé.</p></details>
+<details class="card qa"><summary>Que faites-vous de mes données ?</summary><p>Elles servent seulement à créer et ajuster ton plan. Elles ne sont jamais vendues. Tout est expliqué dans la <a href="confidentialite.html">politique de confidentialité</a>.</p></details>
+</div></section>
+
+<section class="sec" id="liste"><div class="wrap narrow">
+<div class="cta">
+<h2 class="h2">Ne manque pas le lancement</h2>
+<p class="lead">Inscris-toi : je t’écris le jour où UltraMe sort.</p>
+<form class="wl" id="wl-bottom" novalidate>
+<label class="sr" for="wl-bottom-email">Ton courriel</label>
+<div class="wlrow"><input id="wl-bottom-email" type="email" name="email" autocomplete="email" inputmode="email" required maxlength="254" placeholder="ton@courriel.com">
+<input class="hp" type="text" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn" type="submit">Rejoindre la liste d’attente</button></div>
+<p class="wlmsg" role="status" aria-live="polite"></p>
+<p class="wlnote">Un courriel pour t’avertir du lancement. Aucune pub, désinscription en tout temps. <a href="confidentialite.html">Confidentialité</a></p>
+</form>
+</div>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap">
+<div class="footrow"><a class="brand" href="index.html"><img src="img/logo-u.png" alt="" width="18" height="24"><span>UltraMe</span></a>
+<nav><a href="confidentialite.html">Confidentialité</a><a href="conditions.html">Conditions</a><a href="support.html">Support</a><a href="mailto:ultrame.app@outlook.com">Nous joindre</a></nav></div>
+<p class="fine">© 2026 UltraMe · Les plans UltraMe sont des plans d’entraînement, pas un avis médical.</p>
+</div></footer>
+<script>
+(function(){
+var URL="https://jjdbggmvhjdqyqyucudu.supabase.co"+'/rest/v1/waitlist',KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImpqZGJnZ212aGpkcXlxeXVjdWR1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTI0MDg2MTksImV4cCI6MjEwNzk4NDYxOX0.E3TYuFuWk9iblTKqIJaSGgabPixWQV5FqA2OctAmupk";
+var M={"ok":"C’est noté ! Je t’écris dès le lancement.","dup":"Tu es déjà sur la liste. À bientôt !","bad":"Ce courriel n’est pas valide.","err":"Oups, ça n’a pas marché. Vérifie ta connexion et réessaie.","wait":"Un instant…"};
+// Réseau d'où vient la personne : ultrame-app.com/?src=tiktok
+var src=(new URLSearchParams(location.search).get('src')||'').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,40)||null;
+document.querySelectorAll('form.wl').forEach(function(f){
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var out=f.querySelector('.wlmsg'),btn=f.querySelector('button'),email=f.email.value.trim();
+    if(f.site.value){out.textContent=M.ok;return;} // robot
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){out.textContent=M.bad;out.className='wlmsg err';return;}
+    btn.disabled=true;out.className='wlmsg';out.textContent=M.wait;
+    fetch(URL,{method:'POST',headers:{'apikey':KEY,'Content-Type':'application/json','Prefer':'return=minimal'},body:JSON.stringify({email:email,lang:'fr',source:src})})
+    .then(function(r){
+      if(r.status===201||r.status===204){out.textContent=M.ok;out.className='wlmsg ok';f.email.value='';}
+      else if(r.status===409){out.textContent=M.dup;out.className='wlmsg ok';}
+      else{out.textContent=M.err;out.className='wlmsg err';}
+    }).catch(function(){out.textContent=M.err;out.className='wlmsg err';})
+    .finally(function(){btn.disabled=false;});
+  });
+});
+})();
+</script>
+</body>
+</html>

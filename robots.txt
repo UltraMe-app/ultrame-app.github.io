@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ultrame-app.com/sitemap.xml
