@@ -17,11 +17,11 @@ a{color:var(--light)}img{max-width:100%}
 .mtn{position:absolute;z-index:0;pointer-events:none;user-select:none;height:auto}
 .m-hero-r{width:900px;right:-260px;top:-40px}.m-hero-l{width:520px;left:-240px;bottom:-60px;opacity:.7}
 .m-row-r{width:620px;right:-300px;top:10%;opacity:.8}.m-row-l{width:620px;left:-300px;top:20%;opacity:.8}
-.mtn.sm{opacity:.75}.m-faq{width:520px;right:-180px;top:-40px;opacity:.6}.m-cta{width:900px;left:-320px;top:-80px;opacity:.8}
+.mtn.sm{opacity:.75}@media (max-width:1150px){.mtn.hide-md{display:none}}.m-faq{width:520px;right:-180px;top:-40px;opacity:.6}.m-cta{width:900px;left:-320px;top:-80px;opacity:.8}
 section{position:relative}main{overflow-x:clip}
 .eyebrow{display:inline-block;margin:0 0 18px;padding:5px 16px;border:1px solid rgba(141,185,255,.45);background:rgba(76,141,255,.10);border-radius:999px;color:var(--light);font-family:var(--cond);font-weight:700;font-size:16px;letter-spacing:1.6px;text-transform:uppercase}
 .display{font-family:var(--cond);font-weight:700;text-transform:uppercase;line-height:.92;letter-spacing:.5px;margin:0 0 22px;font-size:clamp(64px,10vw,124px)}
-.display.small{font-size:clamp(44px,6vw,64px)}
+.display.en{font-size:clamp(56px,8.6vw,108px)}.grad{white-space:nowrap}.display.small{font-size:clamp(44px,6vw,64px)}
 .grad{background:linear-gradient(90deg,#5B95FF,#8DB9FF 55%,#C2DCFF);-webkit-background-clip:text;background-clip:text;color:transparent}
 .h2{font-family:var(--head);font-weight:800;font-size:clamp(30px,3.6vw,44px);line-height:1.12;letter-spacing:-.6px;margin:0 0 18px}
 .h2 em{font-style:normal;color:var(--light)}
@@ -45,9 +45,21 @@ section{position:relative}main{overflow-x:clip}
 .rowart{display:flex;justify-content:center;align-self:end}
 .row.flip .rowtext{order:2}.row.flip .rowart{order:1}
 .watch{display:block;width:100%;max-width:340px;height:auto;margin-bottom:40px;filter:drop-shadow(0 30px 50px rgba(0,0,0,.55))}
-.faq{padding:96px 0 80px}
-.faqgrid{display:grid;grid-template-columns:1fr 1fr;gap:28px 56px}
-.faqgrid h3{font-family:var(--head);font-weight:800;font-size:20px;margin:0 0 6px;letter-spacing:-.2px}.faqgrid p{margin:0;color:var(--soft)}
+.faq{padding:96px 0 80px}.narrow{max-width:860px}
+.qa{display:flex;flex-direction:column;gap:10px}
+.qa details{background:var(--surface);border:1px solid rgba(255,255,255,.05);border-radius:16px}
+.qa summary{list-style:none;cursor:pointer;padding:20px 56px 20px 22px;position:relative;font-family:var(--head);font-weight:800;font-size:19px;letter-spacing:-.2px}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary:after{content:"";position:absolute;right:24px;top:50%;width:10px;height:10px;margin-top:-7px;border-right:2.5px solid var(--light);border-bottom:2.5px solid var(--light);transform:rotate(45deg);transition:transform .25s ease}
+.qa details[open] summary:after{transform:rotate(-135deg);margin-top:-2px}
+.qa .ans{padding:0 22px 20px}.qa .ans p{margin:0;color:var(--soft)}
+.qa details[open] .ans{animation:qaopen .3s ease}
+@keyframes qaopen{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .rv.up{transform:translateY(60px)}.js .rv.from-r{transform:translateX(50px)}.js .rv.from-l{transform:translateX(-50px)}
+.js .rv.in{opacity:1;transform:none}
+.js .rv.d1{transition-delay:.12s}.js .rv.d2{transition-delay:.24s}.js .rv.d3{transition-delay:.36s}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}.qa details[open] .ans{animation:none}}
 .cta{padding:40px 0 0}.cta .display{font-size:clamp(56px,7.5vw,100px)}
 .ctagrid{display:grid;grid-template-columns:420px 1fr;gap:56px;align-items:end}
 .fan{position:relative;height:470px}
@@ -68,7 +80,7 @@ section{position:relative}main{overflow-x:clip}
 .fine{color:var(--muted);font-size:13.5px;margin:18px 0 0}
 .center{text-align:center;padding:100px 24px}
 @media (max-width:900px){
-.herogrid,.rowgrid,.ctagrid,.faqgrid{grid-template-columns:1fr}
+.herogrid,.rowgrid,.ctagrid{grid-template-columns:1fr}
 .herogrid{padding-top:40px;gap:8px}.herotext{padding-bottom:16px}
 .rowgrid{gap:8px;padding-top:72px}.rowtext{padding-bottom:16px}.row.flip .rowtext{order:1}.row.flip .rowart{order:2}
 .shot,.heroart .shot{max-width:320px}
