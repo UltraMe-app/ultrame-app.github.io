@@ -39,6 +39,9 @@ section{position:relative}main{overflow-x:clip}
 .btn{display:inline-flex;align-items:center;justify-content:center;border:0;cursor:pointer;color:#fff;font:inherit;font-weight:800;font-size:17px;padding:0 28px;height:56px;border-radius:14px;background:linear-gradient(90deg,#2F6BFF,#4C8DFF 50%,#7CB4FF);white-space:nowrap;text-decoration:none}
 .btn:hover{filter:brightness(1.07)}.btn:disabled{opacity:.6;cursor:default}
 .wlmsg{margin:12px 2px 0;font-weight:700;font-size:16px}.wlmsg:empty{display:none}.wlmsg.ok{color:var(--easy)}.wlmsg.err{color:var(--qual)}
+.perk{margin:0 2px 14px;color:var(--ink);font-size:16px;line-height:1.5}.perk strong{color:var(--easy)}
+.wltrial{margin:10px 2px 0;text-align:right;color:var(--light);font-family:var(--cond);font-weight:700;font-size:16px;letter-spacing:1.2px;text-transform:uppercase}
+.social{display:flex;gap:16px;align-items:center}.social a{display:inline-flex;color:var(--soft)}.social a:hover{color:var(--ink)}.social svg{display:block;width:22px;height:22px}
 .wlnote{margin:12px 2px 0;color:var(--muted);font-size:14px;line-height:1.5}.wlnote a{color:var(--soft)}
 .rowgrid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding-top:96px}
 .rowtext{padding-bottom:72px}
@@ -89,5 +92,5 @@ section{position:relative}main{overflow-x:clip}
 }
 @media (max-width:520px){
 .wrap{padding:0 20px}.wlrow{flex-direction:column}.wl input[type=email]{flex:none;width:100%}.btn{width:100%}
-.lead{font-size:18px}.top nav{gap:14px}
+.wltrial{text-align:center}.lead{font-size:18px}.top nav{gap:14px}
 }
